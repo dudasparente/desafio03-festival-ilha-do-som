@@ -44,11 +44,11 @@ As vendas apresentaram uma queda de 18,53% na Praça de Alimentação, entre 20h
 
 Mapa de calor de vendas
 
-"Mapa de vendas" (imagens/mapa_vendas.png)
+mapa_vendas.png)
 
 Mapa de calor de relatos
 
-"Mapa de relatos" (imagens/mapa_relatos.png)
+mapa_relatos.png)
 
 7. Resumo – Contrato de saída
 
